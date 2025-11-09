@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_arus_kas"
+        android:icon="@drawable/ic_graph"
+        android:title="Arus Kas" />
+    <item
+        android:id="@+id/nav_qris_placeholder"
+        android:title=""
+        android:enabled="false" /> <item
+    android:id="@+id/nav_profil"
+    android:icon="@drawable/ic_person_"
+    android:title="Profil" />
+    <item
+        android:id="@+id/nav_keluar"
+        android:icon="@drawable/ic_exit"
+        android:title="Keluar" />
+</menu>

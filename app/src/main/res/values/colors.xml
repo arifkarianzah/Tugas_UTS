@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorPrimary">#388E3C</color>
+
+    <color name="nav_item_color">#1976D2</color>
+
+    <color name="color_gaji_icon">#1565C0</color>
+    <color name="color_petunjuk_icon">#FFB300</color>
+    <color name="color_tentang_icon">#D81B60</color>
+    <color name="color_exit_icon">#C62828</color>
+
+</resources>
